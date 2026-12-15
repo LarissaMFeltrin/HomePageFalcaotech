@@ -438,7 +438,8 @@ h3 { font-family: var(--fonte-titulo); font-weight: 700; line-height: 1.15; }
 .contato__local { display: flex; gap: 40px 64px; align-items: stretch; }
 .contato__dados { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 28px; }
 .contato__unidades { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-.unidade { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+/* As linhas são compartilhadas para telefone e botão ficarem alinhados quando um nome quebra linha */
+.unidade { display: grid; grid-template-rows: subgrid; grid-row: span 5; justify-items: start; align-items: start; gap: 6px; }
 .unidade__telefone { font-family: var(--fonte-titulo); font-weight: 700; font-size: 24px; }
 .unidade__apoio { margin-bottom: 8px; font-size: 16px; color: var(--cinza); }
 .redes { display: flex; gap: 8px; margin-top: 4px; }
