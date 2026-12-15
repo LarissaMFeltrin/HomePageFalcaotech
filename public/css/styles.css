@@ -180,19 +180,6 @@ h3 { font-family: var(--fonte-titulo); font-weight: 700; line-height: 1.15; }
   padding-right: clamp(16px, 3vw, 48px);
 }
 .abertura__apoio { max-width: 34em; color: var(--cinza); font-size: 20px; }
-.abertura__marcas { display: flex; flex-wrap: wrap; gap: 8px; }
-.abertura__marcas li {
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: var(--fundo-escuro);
-  border: 1px solid var(--linha-suave);
-  color: var(--laranja-texto);
-  font-family: var(--fonte-tecnica);
-  font-size: 13px;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
 .abertura__slogan { font-family: var(--fonte-titulo); font-weight: 700; font-size: 22px; }
 .abertura__acoes { display: flex; flex-wrap: wrap; gap: 12px; }
 .abertura__imagem { display: block; min-height: 100%; clip-path: polygon(0 0, 100% 0, 100% 100%, 6% 100%); }
